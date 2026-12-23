@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "af26e7e2cc6e32534bfa9a5d1ec0016d8256e9f08f57fc1684efd3ca05aa44f4",
-      "source": {
-        "revision": "562932cd3f720a088fff27f0a92d5181e526e424",
-        "path": "README.md",
-        "sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456",
-        "authors": [
-          "Alain Rocchelli"
-        ],
-        "locator": "OEIS A401609, revision fifteen, lines five through eight. Distinct primes and the two exceptional indices in the third comment.",
-        "prior_credit": "Alain Rocchelli proposed the conjecture with the exception at thirty two. Sean A. Irvine corrected the first term and added one as an exception. Open Math Agents credits Arav-Bhandari with the proof that both exceptional counts vanish. The existence assertion at all remaining positive indices is still open there."
-      },
       "reading": {
         "en": {
           "statement": "For $n\\ge 1$, let $p_n$ be the $n$th prime and put $P_n=\\prod_{j=1}^n p_j$. For each positive divisor $d$ of $P_n$ with $d<p_n$, form the integer $P_n/d-d$. Let $a(n)$ be the number of distinct primes among these differences.\n\nIs it true that for every integer $n\\ge 1$,\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}?$$\nIn other words, the two indicated counts vanish and every other positive index admits a divisor giving a prime difference.",
@@ -35,7 +23,43 @@
           "title": "素数阶乘的互补约数能否产生素数差，例外是否只有第一项和第三十二项？",
           "value": "即使知道两处例外，仍要判断在其余每个下标能否找到严格小于末个素数的合格约数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The equivalence includes both exceptional values and all other positive indices. Zero is outside the sequence. At thirty two the largest prime in the product is one hundred and thirty one.",
+        "correspondence": {
+          "conclusion": "The count is positive exactly outside the two stated exceptions.",
+          "correspondence": "The prime enumeration in the declaration starts at zero. The product uses exactly the first n indices. A prime plus the divisor must equal the complementary divisor, so this comparison avoids truncated subtraction. Set cardinality counts distinct prime values. The divisor bound makes the sets finite. The equivalence includes both exceptional values and all other positive indices. Zero is outside the sequence. At thirty two the largest prime in the product is one hundred and thirty one.",
+          "definitions": "Use positive indices and positive divisors strictly smaller than the last prime. Count prime values without multiplicity. The difference is taken in the integers.",
+          "hypotheses": "A positive integer index with no upper bound.",
+          "reviewer": "site-review-SjG5oEnk4aWirseUXI-nrFPTgnCZ5glQX-I5wRc__Dk",
+          "scope": "The equivalence includes both exceptional values and all other positive indices. Zero is outside the sequence. At thirty two the largest prime in the product is one hundred and thirty one.",
+          "source_statement": "For $n\\ge 1$, let $p_n$ be the $n$th prime and put $P_n=\\prod_{j=1}^n p_j$. For each positive divisor $d$ of $P_n$ with $d<p_n$, form the integer $P_n/d-d$. Let $a(n)$ be the number of distinct primes among these differences.\n\nIs it true that for every integer $n\\ge 1$,\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}?$$\nIn other words, the two indicated counts vanish and every other positive index admits a divisor giving a prime difference."
+        },
+        "dependencies": "Natural numbers, the increasing enumeration of primes, finite products, divisibility, squarefreeness, set cardinality and list indexing.",
+        "domains": "Use positive indices and positive divisors strictly smaller than the last prime. Count prime values without multiplicity. The difference is taken in the integers.",
+        "evidence": {
+          "audit_sha256": "86311b4015bfcf3bb6b0de8caab4a04c9b1198ae6cb5be52adc7680fe9343909",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a625cdda09f8c8a06aa2062591dc31173324402023c7d71651d5af9b6492aebc"
+        },
+        "nonvacuity": "At the first index the only difference is one. At the second index the divisor one gives five.",
+        "preparer": "site-publication-562932cd3f720a088fff27f0a92d5181e526e424",
+        "reviewer": "site-review-SjG5oEnk4aWirseUXI-nrFPTgnCZ5glQX-I5wRc__Dk",
+        "source_sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456",
+        "target_digest": "af26e7e2cc6e32534bfa9a5d1ec0016d8256e9f08f57fc1684efd3ca05aa44f4"
+      },
+      "source": {
+        "authors": [
+          "Alain Rocchelli"
+        ],
+        "locator": "OEIS A401609, revision fifteen, lines five through eight. Distinct primes and the two exceptional indices in the third comment.",
+        "path": "README.md",
+        "prior_credit": "Alain Rocchelli proposed the conjecture with the exception at thirty two. Sean A. Irvine corrected the first term and added one as an exception. Open Math Agents credits Arav-Bhandari with the proof that both exceptional counts vanish. The existence assertion at all remaining positive indices is still open there.",
+        "revision": "562932cd3f720a088fff27f0a92d5181e526e424",
+        "sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456"
+      },
+      "state": "ready",
+      "target_digest": "af26e7e2cc6e32534bfa9a5d1ec0016d8256e9f08f57fc1684efd3ca05aa44f4"
     }
   }
 }
