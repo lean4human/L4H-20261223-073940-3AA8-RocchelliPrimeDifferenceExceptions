@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-073940-3AA8-RocchelliPrimeDifferenceExceptions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "af26e7e2cc6e32534bfa9a5d1ec0016d8256e9f08f57fc1684efd3ca05aa44f4",
+      "source": {
+        "revision": "562932cd3f720a088fff27f0a92d5181e526e424",
+        "path": "README.md",
+        "sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456",
+        "authors": [
+          "Alain Rocchelli"
+        ],
+        "locator": "OEIS A401609, revision fifteen, lines five through eight. Distinct primes and the two exceptional indices in the third comment.",
+        "prior_credit": "Alain Rocchelli proposed the conjecture with the exception at thirty two. Sean A. Irvine corrected the first term and added one as an exception. Open Math Agents credits Arav-Bhandari with the proof that both exceptional counts vanish. The existence assertion at all remaining positive indices is still open there."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge 1$, let $p_n$ be the $n$th prime and put $P_n=\\prod_{j=1}^n p_j$. For each positive divisor $d$ of $P_n$ with $d<p_n$, form the integer $P_n/d-d$. Let $a(n)$ be the number of distinct primes among these differences.\n\nIs it true that for every integer $n\\ge 1$,\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}?$$\nIn other words, the two indicated counts vanish and every other positive index admits a divisor giving a prime difference.",
+          "title": "Can every primorial except the first and the thirty-second give a prime difference with a divisor below the last prime?",
+          "value": "Knowing the two exceptional values leaves an existence question at every other index, with a strict bound on the divisor."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，记第 $n$ 个素数为 $p_n$，令 $P_n=\\prod_{j=1}^n p_j$。对 $P_n$ 的每个满足 $d<p_n$ 的正约数 $d$，计算整数 $P_n/d-d$。用 $a(n)$ 表示这些差中不同素数的个数。\n\n对每个正整数 $n$，下式是否成立？\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}$$\n换言之，猜想断言这两项的计数为零，其余各项都存在使差为素数的合格约数。",
+          "title": "素数阶乘的互补约数能否产生素数差，例外是否只有第一项和第三十二项？",
+          "value": "即使知道两处例外，仍要判断在其余每个下标能否找到严格小于末个素数的合格约数。"
+        }
+      }
+    }
+  }
 }
