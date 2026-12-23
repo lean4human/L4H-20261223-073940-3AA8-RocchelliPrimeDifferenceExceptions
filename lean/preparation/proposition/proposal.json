@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "excerpt": "prime(n)",
+      "id": "prime",
+      "lean_fragment": "Nat.nth Nat.Prime (n - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n-th primorial",
+      "id": "primorial",
+      "lean_fragment": "((List.range n).map (fun i => Nat.nth Nat.Prime i)).prod",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is a divisor of P(n)",
+      "id": "divisor",
+      "lean_fragment": "0 < d ∧ d ∣ rocchelliProduct n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "d<prime(n)",
+      "id": "bound",
+      "lean_fragment": "d < rocchelliPrime n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "P(n)/d - d",
+      "id": "difference",
+      "lean_fragment": "r + d = rocchelliProduct n / d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "distinct primes",
+      "id": "primes",
+      "lean_fragment": "Nat.Prime r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of distinct primes",
+      "id": "count",
+      "lean_fragment": "(rocchelliPrimes n).ncard",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0",
+      "id": "positive",
+      "lean_fragment": "0 < rocchelliCount n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "except for n = 1 and n = 32",
+      "id": "except",
+      "lean_fragment": "↔ n ≠ 1 ∧ n ≠ 32",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n-th primorial",
+      "id": "index",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-562932cd3f720a088fff27f0a92d5181e526e424",
+  "reading": {
+    "en": {
+      "contribution": "Knowing the two exceptional values leaves an existence question at every other index, with a strict bound on the divisor.",
+      "credit": "Alain Rocchelli proposed the conjecture with the exception at thirty two. Sean A. Irvine corrected the first term and added one as an exception. Open Math Agents credits Arav-Bhandari with the proof that both exceptional counts vanish. The existence assertion at all remaining positive indices is still open there.",
+      "motivation": "The first row has only one allowed divisor. The thirty second row has eighty. Can any other row fail to produce a prime?",
+      "statement": "For $n\\ge 1$, let $p_n$ be the $n$th prime and put $P_n=\\prod_{j=1}^n p_j$. For each positive divisor $d$ of $P_n$ with $d<p_n$, form the integer $P_n/d-d$. Let $a(n)$ be the number of distinct primes among these differences.\n\nIs it true that for every integer $n\\ge 1$,\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}?$$\nIn other words, the two indicated counts vanish and every other positive index admits a divisor giving a prime difference.",
+      "title": "Can every primorial except the first and the thirty-second give a prime difference with a divisor below the last prime?"
+    },
+    "zh": {
+      "contribution": "即使知道两处例外，仍要判断在其余每个下标能否找到严格小于末个素数的合格约数。",
+      "credit": "Alain Rocchelli 最初提出猜想时列出第三十二项为例外。Sean A. Irvine 修正了首项，并把第一项也列为例外。Open Math Agents 将这两项计数为零的证明归给 Arav-Bhandari。其余所有正整数下标的存在性在该项目中仍未解决。",
+      "motivation": "第一行只有一个可取的约数，第三十二行却有八十个。还会有别的行也找不到素数吗？",
+      "statement": "对正整数 $n$，记第 $n$ 个素数为 $p_n$，令 $P_n=\\prod_{j=1}^n p_j$。对 $P_n$ 的每个满足 $d<p_n$ 的正约数 $d$，计算整数 $P_n/d-d$。用 $a(n)$ 表示这些差中不同素数的个数。\n\n对每个正整数 $n$，下式是否成立？\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}$$\n换言之，猜想断言这两项的计数为零，其余各项都存在使差为素数的合格约数。",
+      "title": "素数阶乘的互补约数能否产生素数差，例外是否只有第一项和第三十二项？"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-073940-3AA8-RocchelliPrimeDifferenceExceptions",
+  "review_scope": {
+    "boundary_cases": "The equivalence includes both exceptional values and all other positive indices. Zero is outside the sequence. At thirty two the largest prime in the product is one hundred and thirty one.",
+    "correspondence": {
+      "conclusion": "The count is positive exactly outside the two stated exceptions.",
+      "correspondence": "The prime enumeration in the declaration starts at zero. The product uses exactly the first n indices. A prime plus the divisor must equal the complementary divisor, so this comparison avoids truncated subtraction. Set cardinality counts distinct prime values. The divisor bound makes the sets finite. The equivalence includes both exceptional values and all other positive indices. Zero is outside the sequence. At thirty two the largest prime in the product is one hundred and thirty one.",
+      "definitions": "Use positive indices and positive divisors strictly smaller than the last prime. Count prime values without multiplicity. The difference is taken in the integers.",
+      "hypotheses": "A positive integer index with no upper bound.",
+      "reviewer": "site-review-SjG5oEnk4aWirseUXI-nrFPTgnCZ5glQX-I5wRc__Dk",
+      "scope": "The equivalence includes both exceptional values and all other positive indices. Zero is outside the sequence. At thirty two the largest prime in the product is one hundred and thirty one.",
+      "source_statement": "For $n\\ge 1$, let $p_n$ be the $n$th prime and put $P_n=\\prod_{j=1}^n p_j$. For each positive divisor $d$ of $P_n$ with $d<p_n$, form the integer $P_n/d-d$. Let $a(n)$ be the number of distinct primes among these differences.\n\nIs it true that for every integer $n\\ge 1$,\n$$a(n)>0\\quad\\Longleftrightarrow\\quad n\\notin\\{1,32\\}?$$\nIn other words, the two indicated counts vanish and every other positive index admits a divisor giving a prime difference."
+    },
+    "dependencies": "Natural numbers, the increasing enumeration of primes, finite products, divisibility, squarefreeness, set cardinality and list indexing.",
+    "domains": "Use positive indices and positive divisors strictly smaller than the last prime. Count prime values without multiplicity. The difference is taken in the integers.",
+    "nonvacuity": "At the first index the only difference is one. At the second index the divisor one gives five.",
+    "preparer": "site-publication-562932cd3f720a088fff27f0a92d5181e526e424",
+    "reviewer": "site-review-SjG5oEnk4aWirseUXI-nrFPTgnCZ5glQX-I5wRc__Dk",
+    "source_sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456",
+    "target_digest": "af26e7e2cc6e32534bfa9a5d1ec0016d8256e9f08f57fc1684efd3ca05aa44f4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Alain Rocchelli"
+    ],
+    "locator": "OEIS A401609, revision fifteen, lines five through eight. Distinct primes and the two exceptional indices in the third comment.",
+    "path": "README.md",
+    "prior_credit": "Alain Rocchelli proposed the conjecture with the exception at thirty two. Sean A. Irvine corrected the first term and added one as an exception. Open Math Agents credits Arav-Bhandari with the proof that both exceptional counts vanish. The existence assertion at all remaining positive indices is still open there.",
+    "revision": "562932cd3f720a088fff27f0a92d5181e526e424",
+    "sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456"
+  },
+  "source_digest": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456",
+  "sources": {
+    "README.md": {
+      "sha256": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Data.Nat.Nth\nimport Mathlib.Data.Set.Card\n\nnoncomputable def rocchelliPrime (n : ℕ) : ℕ := Nat.nth Nat.Prime (n - 1)\n\nnoncomputable def rocchelliProduct (n : ℕ) : ℕ :=\n  ((List.range n).map (fun i => Nat.nth Nat.Prime i)).prod\n\ndef rocchelliDivisor (n d : ℕ) : Prop :=\n  0 < d ∧ d ∣ rocchelliProduct n ∧ d < rocchelliPrime n\n\ndef rocchelliPrimes (n : ℕ) : Set ℕ :=\n  {r | Nat.Prime r ∧ ∃ d : ℕ, rocchelliDivisor n d ∧ r + d = rocchelliProduct n / d}\n\nnoncomputable def rocchelliCount (n : ℕ) : ℕ := (rocchelliPrimes n).ncard\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 1 ≤ n → (0 < rocchelliCount n ↔ n ≠ 1 ∧ n ≠ 32)\n",
+    "state": "preparing",
+    "target_digest": "af26e7e2cc6e32534bfa9a5d1ec0016d8256e9f08f57fc1684efd3ca05aa44f4"
+  },
+  "target_id": "proposition"
+}

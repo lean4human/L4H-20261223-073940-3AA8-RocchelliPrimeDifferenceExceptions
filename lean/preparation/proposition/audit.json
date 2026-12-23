@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "prime",
+      "conclusion": "Positive source index n is implemented as zero-based Nat.nth with argument n minus one, giving two as the first prime.",
+      "definitions": "Positive source index n is implemented as zero-based Nat.nth with argument n minus one, giving two as the first prime.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "primorial",
+      "conclusion": "The list range has precisely n indices zero through n minus one, so its product includes the first n primes without repetition.",
+      "definitions": "The list range has precisely n indices zero through n minus one, so its product includes the first n primes without repetition.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "divisor",
+      "conclusion": "The predicate explicitly requires a positive natural divisor of the exact product, and therefore excludes zero.",
+      "definitions": "The predicate explicitly requires a positive natural divisor of the exact product, and therefore excludes zero.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "bound",
+      "conclusion": "The strict inequality in the source is preserved by the strict natural inequality against rocchelliPrime n.",
+      "definitions": "The strict inequality in the source is preserved by the strict natural inequality against rocchelliPrime n.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "difference",
+      "conclusion": "For an allowed divisor, r plus d equals the complementary quotient precisely when the integer difference is the nonnegative integer r.",
+      "definitions": "For an allowed divisor, r plus d equals the complementary quotient precisely when the integer difference is the nonnegative integer r.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "primes",
+      "conclusion": "Membership requires the actual Nat.Prime predicate on the prime value, excluding zero and one.",
+      "definitions": "Membership requires the actual Nat.Prime predicate on the prime value, excluding zero and one.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "count",
+      "conclusion": "The finite set cardinality counts distinct output values, without counting a successful output more than once.",
+      "definitions": "The finite set cardinality counts distinct output values, without counting a successful output more than once.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "positive",
+      "conclusion": "The left side is a positive finite cardinality, equivalent to the existence of at least one eligible prime difference.",
+      "definitions": "The left side is a positive finite cardinality, equivalent to the existence of at least one eligible prime difference.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "except",
+      "conclusion": "The right side excludes exactly the first and thirty-second positive indices. The biconditional gives both the two zero counts and existence everywhere else.",
+      "definitions": "The right side excludes exactly the first and thirty-second positive indices. The biconditional gives both the two zero counts and existence everywhere else.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first index gives difference one; the thirty-second has last prime one hundred and thirty-one and zero prime outputs in the table.",
+      "clause": "index",
+      "conclusion": "The outer quantified natural variable is guarded by one less than or equal to n, which is the source's positive-index domain.",
+      "definitions": "The outer quantified natural variable is guarded by one less than or equal to n, which is the source's positive-index domain.",
+      "dependencies": "The cited Open Math Agents proof gives the two zero counts only. Irvine's finite check and the archive's probable-prime witnesses leave the universal converse open.",
+      "hypotheses": "The count uses positive divisors below the last prime and requires exact primality of their integer differences.",
+      "nonvacuity": "At index two divisor one produces five, and index three supplies three prime outputs. Thus there are permitted witnesses.",
+      "quantifiers": "The conjecture quantifies over every positive natural index, with no upper cutoff and neither exception omitted.",
+      "scope_and_credit": "Rocchelli proposed the original conjecture. Irvine corrected the first term and modified the exception list. The source paragraph correctly credits their respective contributions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a625cdda09f8c8a06aa2062591dc31173324402023c7d71651d5af9b6492aebc",
+  "repository": "lean4human/L4H-20261223-073940-3AA8-RocchelliPrimeDifferenceExceptions",
+  "reviewer_operation": "site-review-SjG5oEnk4aWirseUXI-nrFPTgnCZ5glQX-I5wRc__Dk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The positive-index quantifier and the two exceptions match line eight. At index one the sole divisor is one and gives one. At index thirty-two the last prime is 131 and the published count is zero. Arav-Bhandari’s pinned Lean proof establishes the two zero counts and thus the forward implication. It leaves the converse for all remaining indices open. Irvine’s history note is a reported finite check through 338, and the cited archive for indices 876 through 1000 reports probable-prime witnesses only. The earlier and later revision histories distinguish the original conjecture from Irvine’s later correction. The source and target registration give those roles separately, while the reference records the contributors to the corrected version.",
+  "source_digest": "d54e3e4fb5c436a4357a8c2cac79a115ea4ec8ea9fb1b6a360dca75d94fbf456",
+  "target_id": "proposition"
+}
